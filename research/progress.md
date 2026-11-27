@@ -17,3 +17,6 @@
 2. 段階B: works/ と data/（Parallel web_search/web_fetch を使う。Goodreads等のサイト直接取得は不可、検索抜粋と Wikipedia 等の fetch 経由）
 3. 段階D: catalog/ → index.md → checklist.md
 4. 各段階の終わりに git push を再試行（403が続く場合は記録のみ）
+
+## 備考（push）
+- `git push` は403。ただし GitHub MCP(`mcp__github__*`)は読み取り可。リモートに作業ブランチは未作成(main のみ)。最後の手段: `create_branch` → `push_files` でテキストを上げる(PNGは不可)。段階Dの終わりにやる。
