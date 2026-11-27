@@ -10,7 +10,7 @@ from pathlib import Path
 
 KEYS = ["名前", "階層", "定義", "効く仕組み", "使われた事例", "効果の証拠", "効きにくい条件・反例", "長編シリーズでの注意点", "関連する技法", "出典"]
 LEVELS = ["ミクロ（場面）", "メソ（章・編）", "マクロ（巻・シリーズ全体）"]
-LABELS = ["[データ]", "[経験則]", "[通説]"]
+LABEL_RE = re.compile(r"\[(データ|経験則|通説)[^\]]*\]")  # 「[データ（小標本）]」のような修飾つきも可
 
 
 def check(p: Path) -> list[str]:
@@ -34,7 +34,7 @@ def check(p: Path) -> list[str]:
     if m and m.group(1).strip() not in LEVELS:
         errs.append(f"階層の値が不正: {m.group(1).strip()}")
     ev = re.search(r"^効果の証拠：(.*?)(?=^効きにくい条件・反例：)", body, re.M | re.S)
-    if ev and not any(l in ev.group(1) for l in LABELS):
+    if ev and not LABEL_RE.search(ev.group(1)):
         errs.append("効果の証拠に確信度ラベルがない")
     src = re.search(r"^出典：(.*)$", body, re.M | re.S)
     if src and "http" not in src.group(1):
