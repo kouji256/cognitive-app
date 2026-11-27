@@ -1,0 +1,4 @@
+corpus/
+lexicon/
+__pycache__/
+*.pyc

@@ -1,0 +1,40 @@
+gutenberg_id,title,kind,n_words,nearest_template,corr,svd_mode1,cluster,arc_sd
+84,Frankenstein,deep,75165,Oedipus (fall-rise-fall),0.626,-1.178,2,0.1363
+1342,Pride and Prejudice,deep,122158,Cinderella (rise-fall-rise),0.405,-0.256,4,0.0639
+1400,Great Expectations,deep,186599,Icarus (rise-fall),0.564,-0.056,4,0.071
+345,Dracula,deep,162318,Man in a hole (fall-rise),0.337,-0.11,6,0.0661
+55,The Wonderful Wizard of Oz,deep,39665,Cinderella (rise-fall-rise),0.783,0.335,5,0.0761
+11,Alice's Adventures in Wonderland,fantasy,26687,Rags to riches (rise),0.652,0.277,4,0.0265
+16,Peter Pan,fantasy,47671,Tragedy (fall),0.62,-0.943,4,0.0981
+236,The Jungle Book,fantasy,51761,Rags to riches (rise),0.731,0.706,5,0.0735
+35,The Time Machine,sf,32666,Tragedy (fall),0.884,-1.073,1,0.089
+36,The War of the Worlds,sf,60521,Man in a hole (fall-rise),0.804,-0.359,6,0.0481
+164,Twenty Thousand Leagues under the Sea,sf,103540,Icarus (rise-fall),0.566,-0.178,3,0.0928
+3155,She,adv,131604,Tragedy (fall),0.649,-1.418,1,0.1372
+139,The Lost World,adv,76774,Tragedy (fall),0.637,-0.565,1,0.0743
+120,Treasure Island,adv,69037,Cinderella (rise-fall-rise),0.718,-0.179,1,0.0919
+421,Kidnapped,adv,82500,Man in a hole (fall-rise),0.457,0.045,6,0.053
+43,Strange Case of Dr Jekyll and Mr Hyde,classic,25763,Man in a hole (fall-rise),0.819,-0.135,6,0.043
+98,A Tale of Two Cities,classic,137403,Cinderella (rise-fall-rise),0.498,-0.277,4,0.0921
+730,Oliver Twist,classic,159826,Oedipus (fall-rise-fall),0.462,-0.058,3,0.0971
+1260,Jane Eyre,classic,188445,Cinderella (rise-fall-rise),0.246,0.433,5,0.0887
+768,Wuthering Heights,classic,117121,Man in a hole (fall-rise),0.379,-0.079,6,0.0535
+158,Emma,classic,161010,Tragedy (fall),0.731,-0.717,4,0.0687
+161,Sense and Sensibility,classic,119935,Man in a hole (fall-rise),0.519,-0.581,6,0.0826
+105,Persuasion,classic,83637,Icarus (rise-fall),0.259,-0.092,4,0.0336
+141,Mansfield Park,classic,160477,Oedipus (fall-rise-fall),0.557,-0.178,6,0.0753
+121,Northanger Abbey,classic,77758,Tragedy (fall),0.537,-0.848,2,0.0832
+174,The Picture of Dorian Gray,classic,79703,Tragedy (fall),0.807,-1.343,1,0.13
+219,Heart of Darkness,classic,38784,Tragedy (fall),0.94,-0.485,4,0.0395
+1661,The Adventures of Sherlock Holmes,classic,105354,Man in a hole (fall-rise),0.594,-0.321,6,0.0793
+2852,The Hound of the Baskervilles,classic,59518,Tragedy (fall),0.744,-0.57,1,0.0676
+514,Little Women,classic,186829,Rags to riches (rise),0.258,0.119,6,0.0687
+76,Adventures of Huckleberry Finn,classic,112194,Icarus (rise-fall),0.468,-0.286,4,0.0606
+74,The Adventures of Tom Sawyer,classic,71380,Oedipus (fall-rise-fall),0.584,-1.057,2,0.12
+521,Robinson Crusoe,classic,121462,Man in a hole (fall-rise),0.287,-0.255,4,0.0838
+215,The Call of the Wild,classic,32152,Rags to riches (rise),0.919,0.894,5,0.0779
+910,White Fang,classic,72934,Cinderella (rise-fall-rise),0.622,0.092,4,0.0526
+940,The Last of the Mohicans,classic,148802,Oedipus (fall-rise-fall),0.134,-0.048,6,0.0975
+209,The Turn of the Screw,classic,42868,Oedipus (fall-rise-fall),0.732,-0.298,6,0.0462
+244,A Study in Scarlet,classic,44165,Oedipus (fall-rise-fall),0.937,-0.149,6,0.0778
+2641,A Room with a View,classic,67509,Oedipus (fall-rise-fall),0.542,-0.19,4,0.0397

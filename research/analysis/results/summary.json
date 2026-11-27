@@ -1,0 +1,216 @@
+{
+  "n_books": 39,
+  "excluded": [
+    [
+      "Moby Dick",
+      216067
+    ],
+    [
+      "David Copperfield",
+      359068
+    ],
+    [
+      "Vanity Fair",
+      306894
+    ],
+    [
+      "Middlemarch",
+      320384
+    ],
+    [
+      "The Count of Monte Cristo",
+      463474
+    ],
+    [
+      "The Three Musketeers",
+      230207
+    ],
+    [
+      "War and Peace",
+      566503
+    ],
+    [
+      "Crime and Punishment",
+      205069
+    ]
+  ],
+  "svd": [
+    {
+      "mode": 1,
+      "var_explained": 0.2653213186665246,
+      "closest_template": "Rags to riches (rise)",
+      "signed_corr": 0.9277309271710942
+    },
+    {
+      "mode": 2,
+      "var_explained": 0.21749669516843462,
+      "closest_template": "Cinderella (rise-fall-rise)",
+      "signed_corr": -0.7616187158935808
+    },
+    {
+      "mode": 3,
+      "var_explained": 0.1131162417452117,
+      "closest_template": "Man in a hole (fall-rise)",
+      "signed_corr": 0.8300869954802558
+    },
+    {
+      "mode": 4,
+      "var_explained": 0.09228153898007882,
+      "closest_template": "Cinderella (rise-fall-rise)",
+      "signed_corr": -0.4311335285254779
+    },
+    {
+      "mode": 5,
+      "var_explained": 0.07542433349004644,
+      "closest_template": "Man in a hole (fall-rise)",
+      "signed_corr": -0.28402499495286004
+    },
+    {
+      "mode": 6,
+      "var_explained": 0.05242972168303198,
+      "closest_template": "Rags to riches (rise)",
+      "signed_corr": -0.10423402254570253
+    }
+  ],
+  "var_top6_real": 0.8160698497333281,
+  "var_top6_null": 0.7196969515492145,
+  "amp_real": 0.07582171272093827,
+  "amp_null": 0.027169718507101752,
+  "clusters": [
+    {
+      "cluster": 1,
+      "size": 6,
+      "closest_template": "Rags to riches (rise)",
+      "signed_corr": -0.8260395685116747,
+      "amplitude_sd": 0.08009080324154173,
+      "members": [
+        "The Time Machine",
+        "She",
+        "The Lost World",
+        "Treasure Island",
+        "The Picture of Dorian Gray",
+        "The Hound of the Baskervilles"
+      ]
+    },
+    {
+      "cluster": 2,
+      "size": 3,
+      "closest_template": "Cinderella (rise-fall-rise)",
+      "signed_corr": -0.5504579571849109,
+      "amplitude_sd": 0.10342954186147935,
+      "members": [
+        "Frankenstein",
+        "Northanger Abbey",
+        "The Adventures of Tom Sawyer"
+      ]
+    },
+    {
+      "cluster": 3,
+      "size": 2,
+      "closest_template": "Man in a hole (fall-rise)",
+      "signed_corr": -0.5473441791742798,
+      "amplitude_sd": 0.0783167316052089,
+      "members": [
+        "Twenty Thousand Leagues under the Sea",
+        "Oliver Twist"
+      ]
+    },
+    {
+      "cluster": 4,
+      "size": 12,
+      "closest_template": "Rags to riches (rise)",
+      "signed_corr": -0.6049255124666875,
+      "amplitude_sd": 0.034240538479201416,
+      "members": [
+        "Pride and Prejudice",
+        "Great Expectations",
+        "Alice's Adventures in Wonderland",
+        "Peter Pan",
+        "A Tale of Two Cities",
+        "Emma",
+        "Persuasion",
+        "Heart of Darkness",
+        "Adventures of Huckleberry Finn",
+        "Robinson Crusoe",
+        "White Fang",
+        "A Room with a View"
+      ]
+    },
+    {
+      "cluster": 5,
+      "size": 4,
+      "closest_template": "Rags to riches (rise)",
+      "signed_corr": 0.7331234712184055,
+      "amplitude_sd": 0.05264194168751149,
+      "members": [
+        "The Wonderful Wizard of Oz",
+        "The Jungle Book",
+        "Jane Eyre",
+        "The Call of the Wild"
+      ]
+    },
+    {
+      "cluster": 6,
+      "size": 12,
+      "closest_template": "Cinderella (rise-fall-rise)",
+      "signed_corr": -0.693602483347413,
+      "amplitude_sd": 0.03494359169530635,
+      "members": [
+        "Dracula",
+        "The War of the Worlds",
+        "Kidnapped",
+        "Strange Case of Dr Jekyll and Mr Hyde",
+        "Wuthering Heights",
+        "Sense and Sensibility",
+        "Mansfield Park",
+        "The Adventures of Sherlock Holmes",
+        "Little Women",
+        "The Last of the Mohicans",
+        "The Turn of the Screw",
+        "A Study in Scarlet"
+      ]
+    }
+  ],
+  "robustness": {
+    "window_5000": [
+      0.8759143386124111,
+      0.8349192910562047,
+      0.797934499408983,
+      0.6466522456569115
+    ],
+    "window_20000": [
+      0.9240927998002474,
+      0.8422719663260817,
+      0.8506326747522771,
+      0.8251552396075585
+    ],
+    "vader": [
+      0.8731648407852336,
+      0.6032906778301332,
+      0.6229214507232121,
+      0.4499701351060957
+    ],
+    "split_half_mean_top4": [
+      0.6835627254727151,
+      0.6396884689355924,
+      0.5232573965039479,
+      0.5080025657229028
+    ],
+    "split_half_min_top4": [
+      0.5051162460298259,
+      0.40624890621826226,
+      0.391821641554004,
+      0.25087666335805137
+    ]
+  },
+  "ward_final_linkage_real": 3.619495695842268,
+  "ward_final_linkage_null": 1.3457576330287626,
+  "template_counts": {
+    "Rags to riches (rise)": 4,
+    "Tragedy (fall)": 9,
+    "Man in a hole (fall-rise)": 8,
+    "Icarus (rise-fall)": 4,
+    "Cinderella (rise-fall-rise)": 6,
+    "Oedipus (fall-rise-fall)": 8
+  }
+}

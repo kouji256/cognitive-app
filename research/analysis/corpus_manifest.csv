@@ -1,0 +1,54 @@
+gutenberg_id,title,author,kind,repo,bytes,source_url
+84,Frankenstein,Shelley,deep,Frankenstein_84,448717,https://raw.githubusercontent.com/GITenberg/Frankenstein_84/master/84.txt
+1342,Pride and Prejudice,Austen,deep,Pride-and-Prejudice_1342,717602,https://raw.githubusercontent.com/GITenberg/Pride-and-Prejudice_1342/master/1342.txt
+1400,Great Expectations,Dickens,deep,Great-Expectations_1400,1033801,https://raw.githubusercontent.com/GITenberg/Great-Expectations_1400/master/1400.txt
+345,Dracula,Stoker,deep,Dracula_345,883158,https://raw.githubusercontent.com/GITenberg/Dracula_345/master/345.txt
+55,The Wonderful Wizard of Oz,Baum,deep,The-Wonderful-Wizard-of-Oz_55,232789,https://raw.githubusercontent.com/GITenberg/The-Wonderful-Wizard-of-Oz_55/master/55.txt
+11,Alice's Adventures in Wonderland,Carroll,fantasy,nltk_data,148000,https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/corpora/gutenberg.zip (carroll-alice.txt)
+16,Peter Pan,Barrie,fantasy,Peter-Pan_16,284825,https://raw.githubusercontent.com/GITenberg/Peter-Pan_16/master/16.txt
+325,Phantastes,MacDonald,fantasy,FAILED,0,
+236,The Jungle Book,Kipling,fantasy,The-Jungle-Book_236,298806,https://raw.githubusercontent.com/GITenberg/The-Jungle-Book_236/master/236.txt
+35,The Time Machine,Wells,sf,The-Time-Machine_35,201930,https://raw.githubusercontent.com/GITenberg/The-Time-Machine_35/master/35.txt
+36,The War of the Worlds,Wells,sf,The-War-of-the-Worlds_36,365445,https://raw.githubusercontent.com/GITenberg/The-War-of-the-Worlds_36/master/36.txt
+164,Twenty Thousand Leagues under the Sea,Verne,sf,Twenty-Thousand-Leagues-under-the-Sea_164,621865,https://raw.githubusercontent.com/GITenberg/Twenty-Thousand-Leagues-under-the-Sea_164/master/164.txt
+103,Around the World in Eighty Days,Verne,adv,FAILED,0,
+2166,King Solomon's Mines,Haggard,adv,FAILED,0,
+3155,She,Haggard,adv,She_3155,767705,https://raw.githubusercontent.com/GITenberg/She_3155/master/3155.txt
+139,The Lost World,Doyle,adv,The-Lost-World_139,451813,https://raw.githubusercontent.com/GITenberg/The-Lost-World_139/master/139.txt
+120,Treasure Island,Stevenson,adv,Treasure-Island_120,391591,https://raw.githubusercontent.com/GITenberg/Treasure-Island_120/master/120.txt
+421,Kidnapped,Stevenson,adv,Kidnapped_421,450835,https://raw.githubusercontent.com/GITenberg/Kidnapped_421/master/421.txt
+43,Strange Case of Dr Jekyll and Mr Hyde,Stevenson,classic,The-Strange-Case-of-Dr.-Jekyll-and-Mr.-Hyde_43,160913,https://raw.githubusercontent.com/GITenberg/The-Strange-Case-of-Dr.-Jekyll-and-Mr.-Hyde_43/master/43.txt
+2701,Moby Dick,Melville,classic,Moby-Dick--Or-The-Whale_2701,1257304,https://raw.githubusercontent.com/GITenberg/Moby-Dick--Or-The-Whale_2701/master/2701.txt
+98,A Tale of Two Cities,Dickens,classic,A-Tale-of-Two-Cities_98,792985,https://raw.githubusercontent.com/GITenberg/A-Tale-of-Two-Cities_98/master/98.txt
+730,Oliver Twist,Dickens,classic,Oliver-Twist_730,936281,https://raw.githubusercontent.com/GITenberg/Oliver-Twist_730/master/730.txt
+766,David Copperfield,Dickens,classic,David-Copperfield_766,1992563,https://raw.githubusercontent.com/GITenberg/David-Copperfield_766/master/766.txt
+1260,Jane Eyre,Bronte,classic,Jane-Eyre_1260,1070330,https://raw.githubusercontent.com/GITenberg/Jane-Eyre_1260/master/1260.txt
+768,Wuthering Heights,Bronte,classic,Wuthering-Heights_768,681637,https://raw.githubusercontent.com/GITenberg/Wuthering-Heights_768/master/768.txt
+158,Emma,Austen,classic,Emma_158,918962,https://raw.githubusercontent.com/GITenberg/Emma_158/master/158.txt
+161,Sense and Sensibility,Austen,classic,Sense-and-Sensibility_161,706143,https://raw.githubusercontent.com/GITenberg/Sense-and-Sensibility_161/master/161.txt
+105,Persuasion,Austen,classic,Persuasion_105,495015,https://raw.githubusercontent.com/GITenberg/Persuasion_105/master/105.txt
+141,Mansfield Park,Austen,classic,Mansfield-Park_141,918376,https://raw.githubusercontent.com/GITenberg/Mansfield-Park_141/master/141.txt
+121,Northanger Abbey,Austen,classic,Northanger-Abbey_121,461027,https://raw.githubusercontent.com/GITenberg/Northanger-Abbey_121/master/121.txt
+174,The Picture of Dorian Gray,Wilde,classic,The-Picture-of-Dorian-Gray_174,462103,https://raw.githubusercontent.com/GITenberg/The-Picture-of-Dorian-Gray_174/master/174.txt
+219,Heart of Darkness,Conrad,classic,Heart-of-Darkness_219,233531,https://raw.githubusercontent.com/GITenberg/Heart-of-Darkness_219/master/219.txt
+1661,The Adventures of Sherlock Holmes,Doyle,classic,The-Adventures-of-Sherlock-Holmes_1661,594941,https://raw.githubusercontent.com/GITenberg/The-Adventures-of-Sherlock-Holmes_1661/master/1661.txt
+2852,The Hound of the Baskervilles,Doyle,classic,The-Hound-of-the-Baskervilles_2852,346361,https://raw.githubusercontent.com/GITenberg/The-Hound-of-the-Baskervilles_2852/master/2852.txt
+514,Little Women,Alcott,classic,Little-Women_514,1053433,https://raw.githubusercontent.com/GITenberg/Little-Women_514/master/514.txt
+76,Adventures of Huckleberry Finn,Twain,classic,Adventures-of-Huckleberry-Finn_76,597615,https://raw.githubusercontent.com/GITenberg/Adventures-of-Huckleberry-Finn_76/master/76.txt
+74,The Adventures of Tom Sawyer,Twain,classic,The-Adventures-of-Tom-Sawyer_74,416176,https://raw.githubusercontent.com/GITenberg/The-Adventures-of-Tom-Sawyer_74/master/74.txt
+599,Vanity Fair,Thackeray,classic,Vanity-Fair_599,1765734,https://raw.githubusercontent.com/GITenberg/Vanity-Fair_599/master/599.txt
+110,Tess of the d'Urbervilles,Hardy,classic,FAILED,0,
+145,Middlemarch,Eliot,classic,Middlemarch_145,1847708,https://raw.githubusercontent.com/GITenberg/Middlemarch_145/master/145.txt
+135,Les Miserables,Hugo,classic,FAILED,0,
+1184,The Count of Monte Cristo,Dumas,classic,The-Count-of-Monte-Cristo_1184,2686009,https://raw.githubusercontent.com/GITenberg/The-Count-of-Monte-Cristo_1184/master/1184.txt
+1257,The Three Musketeers,Dumas,classic,The-Three-Musketeers_1257,1348340,https://raw.githubusercontent.com/GITenberg/The-Three-Musketeers_1257/master/1257.txt
+2600,War and Peace,Tolstoy,classic,War-and-Peace_2600,3226652,https://raw.githubusercontent.com/GITenberg/War-and-Peace_2600/master/2600.txt
+521,Robinson Crusoe,Defoe,classic,The-Life-and-Adventures-of-Robinson-Crusoe_521,653261,https://raw.githubusercontent.com/GITenberg/The-Life-and-Adventures-of-Robinson-Crusoe_521/master/521.txt
+829,Gulliver's Travels,Swift,classic,FAILED,0,
+215,The Call of the Wild,London,classic,The-Call-of-the-Wild_215,198548,https://raw.githubusercontent.com/GITenberg/The-Call-of-the-Wild_215/master/215.txt
+910,White Fang,London,classic,White-Fang_910,427340,https://raw.githubusercontent.com/GITenberg/White-Fang_910/master/910.txt
+940,The Last of the Mohicans,Cooper,classic,The-Last-of-the-Mohicans--A-narrative-of-1757_940,881808,https://raw.githubusercontent.com/GITenberg/The-Last-of-the-Mohicans--A-narrative-of-1757_940/master/940.txt
+2554,Crime and Punishment,Dostoyevsky,classic,Crime-and-Punishment_2554,1176893,https://raw.githubusercontent.com/GITenberg/Crime-and-Punishment_2554/master/2554.txt
+209,The Turn of the Screw,James,classic,The-Turn-of-the-Screw_209,252974,https://raw.githubusercontent.com/GITenberg/The-Turn-of-the-Screw_209/master/209.txt
+244,A Study in Scarlet,Doyle,classic,A-Study-in-Scarlet_244,267485,https://raw.githubusercontent.com/GITenberg/A-Study-in-Scarlet_244/master/244.txt
+2641,A Room with a View,Forster,classic,A-Room-with-a-View_2641,404015,https://raw.githubusercontent.com/GITenberg/A-Room-with-a-View_2641/master/2641.txt

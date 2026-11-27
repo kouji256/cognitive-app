@@ -1,0 +1,19 @@
+# 進捗ログ（再開用）
+
+**再開手順**: このファイルの「次にやること」を上から実行する。完了したら「完了」に移し、日時を付ける。コミットは小まめに（`git log` が真実の記録）。プッシュは 403 で失敗中（Claude GitHub App 未導入）。成功するまで各段階の終わりに再試行する。
+
+## 運用ルール（ユーザー指示 2026-11-27）
+- 朝まで無人。質問で止まらない。迷ったら妥当な方を選び `decisions.md` に理由を記録。
+- 確信度ラベル・出典URL・本文非複製・因果を主張しない、は不変。
+
+## 完了
+- [2026-11-27] 段階A: README / frameworks.md / evidence.md（コミット d6bce96、未プッシュ）
+
+- [2026-11-27] 環境確認: gutenberg.org/IMDb/Goodreads等は403。raw.githubusercontent.com, pypi は可。→ D-07
+- [2026-11-27] 段階C 一次完了: analysis/ (arclib, analyze_arc, fetch_gutenberg, run_validation, results.md)。39作。上位3モードは再現、6型は確認できず。
+
+## 次にやること
+1. (任意・余力) 段階Cの追試: GITenberg から標本を増やして n≈100 で再実行
+2. 段階B: works/ と data/（Parallel web_search/web_fetch を使う。Goodreads等のサイト直接取得は不可、検索抜粋と Wikipedia 等の fetch 経由）
+3. 段階D: catalog/ → index.md → checklist.md
+4. 各段階の終わりに git push を再試行（403が続く場合は記録のみ）
