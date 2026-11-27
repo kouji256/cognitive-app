@@ -16,6 +16,8 @@
 
 - [2026-11-27] 段階B ほぼ完了: works/ 17ファイル(mistborn, stormlight, asoiaf, wheel-of-time, harry-potter, broken-earth, earthsea, farseer, jonathan-strange, kingkiller, moribito, juuni-kokki, hxh, kimetsu, fma, breaking-bad, got-season8)。data/ に掲載順CSV・IMDb・Goodreads・レビュー語。未着手: yakusoku-no-neverland(D-11)。
 
+- [2026-11-27] 段階D 進行中: catalog/ に10個(micro6, meso4)。形式チェック: `python3 -I research/catalog/_check_format.py`。技法計画は frameworks.md §3 を31個に再編: 残り meso: expand-not-add, progress-types, doubt-before-payoff, ten-turn, revelation-chain, pov-rotation-split, rule-as-arc-topic / macro: ppp-long-term, convergence-finale, heros-journey-stages, beat-sheet-positions, lack-and-recovery, emotional-arc-shapes, volume-and-series-two-layers, trilogy-as-three-acts, slow-burn-conditions, publication-gap-and-split, mid-series-slump, theme-shift-mid-series, alternating-protagonists, final-volume-structure-change。生成スクリプトは scratchpad の gen.py (W関数)。
+
 ## 次にやること
 1. (任意・余力) 段階Cの追試: GITenberg から標本を増やして n≈100 で再実行
 2. 段階B: works/ と data/（Parallel web_search/web_fetch を使う。Goodreads等のサイト直接取得は不可、検索抜粋と Wikipedia 等の fetch 経由）
