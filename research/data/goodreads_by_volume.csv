@@ -1,0 +1,33 @@
+series,volume,title,year,avg_rating,n_ratings,source_url,note
+Mistborn,1,The Final Empire,2006,4.48,1105635,https://www.goodreads.com/series/40910-the-mistborn-saga,
+Mistborn,2,The Well of Ascension,2007,4.37,743387,https://www.goodreads.com/series/40910-the-mistborn-saga,
+Mistborn,3,The Hero of Ages,2008,4.56,670242,https://www.goodreads.com/series/40910-the-mistborn-saga,
+Mistborn Era2,4,The Alloy of Law,2011,4.19,319348,https://www.goodreads.com/series/40910-the-mistborn-saga,
+Stormlight,1,The Way of Kings,2010,4.66,739344,https://www.goodreads.com/series/49075-the-stormlight-archive,
+Stormlight,2,Words of Radiance,2014,4.76,,https://thefantasyreviews.com/2026/09/28/the-stormlight-archive-books-ranked-according-to-goodreads-2,secondary source (count not obtained)
+Stormlight,3,Oathbringer,2017,4.59,401375,https://www.goodreads.com/series/49075-the-stormlight-archive,
+Stormlight,4,Rhythm of War,2020,4.56,274037,https://www.goodreads.com/book/show/49021976-rhythm-of-war,
+Stormlight,5,Wind and Truth,2024,4.35,168995,https://www.goodreads.com/series/49075-the-stormlight-archive,recent release; counts not comparable
+ASOIAF,1,A Game of Thrones,1996,4.44,,https://thefantasyreviews.com/2023/08/01/the-game-of-thrones-books-ranked-according-to-goodreads,secondary source (count not obtained)
+ASOIAF,2,A Clash of Kings,1998,4.41,,https://thefantasyreviews.com/2023/08/01/the-game-of-thrones-books-ranked-according-to-goodreads,secondary source (count not obtained)
+ASOIAF,3,A Storm of Swords,2000,4.55,876910,https://www.goodreads.com/series/43790-a-song-of-ice-and-fire,
+ASOIAF,4,A Feast for Crows,2005,4.18,818211,https://www.goodreads.com/series/43790-a-song-of-ice-and-fire,5-year gap after book 3
+ASOIAF,5,A Dance with Dragons,2011,4.35,760390,https://www.goodreads.com/series/43790-a-song-of-ice-and-fire,6-year gap after book 4
+Wheel of Time,7,A Crown of Swords,1996,4.07,194178,https://www.goodreads.com/series/41526-the-wheel-of-time,
+Wheel of Time,8,The Path of Daggers,1998,3.93,169402,https://www.goodreads.com/series/41526-the-wheel-of-time,
+Wheel of Time,10,Crossroads of Twilight,2003,3.76,146734,https://www.goodreads.com/series/41526-the-wheel-of-time,
+Harry Potter,1,Sorcerer's Stone,1997,4.47,11633684,http://goodreads.com/list/show/169402.The_Harry_Potter_books,
+Harry Potter,2,Chamber of Secrets,1998,4.43,4590227,http://goodreads.com/list/show/169402.The_Harry_Potter_books,
+Harry Potter,4,Goblet of Fire,2000,4.57,4282173,http://goodreads.com/list/show/169402.The_Harry_Potter_books,
+Harry Potter,5,Order of the Phoenix,2003,4.50,3869441,http://goodreads.com/list/show/169402.The_Harry_Potter_books,
+Harry Potter,6,Half-Blood Prince,2005,4.58,3723963,http://goodreads.com/list/show/169402.The_Harry_Potter_books,
+Harry Potter,7,Deathly Hallows,2007,4.62,4178841,http://goodreads.com/list/show/169402.The_Harry_Potter_books,
+Earthsea,1,A Wizard of Earthsea,1968,4.01,381263,https://www.goodreads.com/series/40909-earthsea-cycle,
+Earthsea,2,The Tombs of Atuan,1970,4.14,143357,https://www.goodreads.com/series/40909-earthsea-cycle,
+Earthsea,3,The Farthest Shore,1972,4.13,132218,https://www.goodreads.com/series/40909-earthsea-cycle,
+Earthsea,4,Tehanu,1990,4.07,63500,https://www.goodreads.com/series/40909-earthsea-cycle,theme/style shift after ~18-year gap
+Earthsea,5,Tales from Earthsea,2001,4.09,35160,https://www.goodreads.com/series/40909-earthsea-cycle,
+Kingkiller,1,The Name of the Wind,2007,4.52,1128255,https://www.goodreads.com/series/45262-the-kingkiller-chronicle,
+Kingkiller,2,The Wise Man's Fear,2011,4.55,644652,https://www.goodreads.com/series/45262-the-kingkiller-chronicle,
+Kingkiller,2.5,The Slow Regard of Silent Things,2014,3.86,165042,https://www.goodreads.com/series/45262-the-kingkiller-chronicle,novella
+Strange & Norrell,1,Jonathan Strange & Mr Norrell,2004,3.88,264814,https://www.goodreads.com/book/show/14201.Jonathan_Strange_Mr_Norrell,single volume; 36% 5-star
