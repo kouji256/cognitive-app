@@ -18,11 +18,11 @@
 
 - [2026-11-27] 段階D 進行中: catalog/ に10個(micro6, meso4)。形式チェック: `python3 -I research/catalog/_check_format.py`。技法計画は frameworks.md §3 を31個に再編: 残り meso: expand-not-add, progress-types, doubt-before-payoff, ten-turn, revelation-chain, pov-rotation-split, rule-as-arc-topic / macro: ppp-long-term, convergence-finale, heros-journey-stages, beat-sheet-positions, lack-and-recovery, emotional-arc-shapes, volume-and-series-two-layers, trilogy-as-three-acts, slow-burn-conditions, publication-gap-and-split, mid-series-slump, theme-shift-mid-series, alternating-protagonists, final-volume-structure-change。生成スクリプトは scratchpad の gen.py (W関数)。
 
-## 次にやること
-1. (任意・余力) 段階Cの追試: GITenberg から標本を増やして n≈100 で再実行
-2. 段階B: works/ と data/（Parallel web_search/web_fetch を使う。Goodreads等のサイト直接取得は不可、検索抜粋と Wikipedia 等の fetch 経由）
-3. 段階D: catalog/ → index.md → checklist.md
-4. 各段階の終わりに git push を再試行（403が続く場合は記録のみ）
+- [2026-11-27] 段階D 完了: catalog/ 31技法(形式チェックOK)・index.md・checklist.md。
 
-## 備考（push）
-- `git push` は403。ただし GitHub MCP(`mcp__github__*`)は読み取り可。リモートに作業ブランチは未作成(main のみ)。最後の手段: `create_branch` → `push_files` でテキストを上げる(PNGは不可)。段階Dの終わりにやる。
+## 次にやること（任意・余力）
+1. **push**: `git push -u origin claude/narrative-structure-catalog-rv9rne` が403。Claude GitHub App の導入／再接続後に再試行。それまではコンテナ内のコミットのみ。
+2. works/ に yakusoku-no-neverland.md（ジャジャン研の掲載順を取得して data/ に追加）、ハガレンの編の構成表、Winter's Heart の Goodreads 数値、読書メーター・Goodreads の数値が未取得の作品（moribito, juuni-kokki, kimetsu, broken-earth, farseer）の補完。
+3. 段階Cの追試（標本を n≈100 に増やす。GITenberg の取得リストを拡張）と、日本語対応（oseti）。
+4. 書籍本文を読めていない理論（Truby, McKee, Snyder, 大塚, 新城）の一次確認。
+5. catalog の各技法の「使われた事例」に、章・話単位の節目の位置を追加（現在は巻・編単位）。
