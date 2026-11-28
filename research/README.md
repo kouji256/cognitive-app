@@ -53,6 +53,6 @@ research/
 | A | 手順1（理論）＋手順2（実証研究） | 完了（`frameworks.md`, `evidence.md`） |
 | B | 手順3（作品）＋手順4（効果の証拠） | ほぼ完了: `works/` 17作品、`data/`（掲載順・IMDb・Goodreads・レビュー語）。未着手: 約束のネバーランド（D-11） |
 | C | 手順5（Gutenberg での検証） | 完了（39作。上位3モードは再現、6つの型は確認できず）`analysis/results.md` |
-| D | 手順6（カタログ）＋手順7（点検表） | 完了: `catalog/` 31技法＋`index.md`、`checklist.md` |
+| D | 手順6（カタログ）＋手順7（点検表） | 完了: `catalog/` 34技法＋`index.md`、`checklist.md`。メソ層の読者評価は `data/arc_reception.*`（段階1） |
 
 再開用の記録: [progress.md](progress.md)、判断の記録: [decisions.md](decisions.md)。

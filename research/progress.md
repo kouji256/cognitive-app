@@ -20,6 +20,8 @@
 
 - [2026-11-27] 段階D 完了: catalog/ 31技法(形式チェックOK)・index.md・checklist.md。
 
+- [2026-11-28] メソ層 段階1 完了: data/arc_reception.csv（7作品・49編・69行）/.md、catalog に meso 3技法追加（計34）、checklist B-4 追加。段階2（ハガレン・進撃・ベルセルク・呪術・チェンソー・約ネバの票数データ）は未着手。push はApp導入後に成功。
+
 ## 次にやること（任意・余力）
 1. **push**: `git push -u origin claude/narrative-structure-catalog-rv9rne` が403。Claude GitHub App の導入／再接続後に再試行。それまではコンテナ内のコミットのみ。
 2. works/ に yakusoku-no-neverland.md（ジャジャン研の掲載順を取得して data/ に追加）、ハガレンの編の構成表、Winter's Heart の Goodreads 数値、読書メーター・Goodreads の数値が未取得の作品（moribito, juuni-kokki, kimetsu, broken-earth, farseer）の補完。

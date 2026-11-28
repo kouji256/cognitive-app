@@ -54,6 +54,11 @@
 28. **魔法の規則の開示は、巻ごとの読者の理解の到達点として管理されているか。**（[経験則] magic-understanding-vs-resolution、expand-not-add）
 29. **規則そのものを主題にする編（ゲームや試験のような）を置く予定はあるか。** あるなら、規則の説明で長くなりすぎないか。（[データ（小標本）] [rule-as-arc-topic](catalog/meso_rule-as-arc-topic.md)）
 
+### B-4 編の山（読者アンケート由来。../data/arc_reception.md）
+35. **編の山に置く人物（救出・別れ・死の対象）に、その編の前から読者が愛着を持つ期間を確保しているか。** 編単独で別れを置いても、愛着がなければ効かない可能性がある。（[データ（小標本）] [rescue-and-farewell](catalog/meso_rescue-and-farewell.md)）
+36. **敵の背景（なぜ敵になったか）を描く編はあるか。** 最終敵の背景は、どの巻の約束として扱うか。（[データ（小標本）] [enemy-backstory](catalog/meso_enemy-backstory.md)）
+37. **編ごとに形式・ルール・舞台を替える場合、シリーズ全体の軸（人物の弧・主筋）は別の階層で管理されているか。**（[データ（小標本）] [arc-format-variation](catalog/meso_arc-format-variation.md)）
+
 ## C. ミクロ（場面）
 
 30. **場面の始まりと終わりで、人物の状況（価値）は変わっているか。** 変わらない場面は、説明のためだけに置いていないか。（[経験則] [value-turn](catalog/micro_value-turn.md)）
